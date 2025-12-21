@@ -16,6 +16,7 @@ Group:          Editors
 Obsoletes:      elib < %{epoch}:%{version}-%{release}
 Provides:       elib = %{epoch}:%{version}-%{release}
 BuildArch:      noarch
+BuildRequires:	make
 BuildRequires:  emacs-bin
 BuildRequires:  texinfo
 
