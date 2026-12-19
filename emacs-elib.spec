@@ -3,7 +3,7 @@
 
 Name:           emacs-%{fname}
 Version:        1.0
-Release:        15
+Release:        16
 Epoch:          0
 Summary:        Emacs Lisp Library
 Requires:       emacs >= 0:20.7
@@ -25,8 +25,8 @@ The Emacs Lisp Library.
 
 %prep
 %setup -q -n %{fname}-%{version}
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 %build
 %make
